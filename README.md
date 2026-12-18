@@ -10,6 +10,7 @@ forward kinematics. Lowering lambda moves the tokenizer smoothly along the rate-
 
 This repository contains the code, the released checkpoints' loader, and the scripts that reproduce the reconstruction results and figures
 of the paper (CAMEO and CASP14). Data, checkpoints and cached results of the other methods are distributed as one archive on Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24173649.svg)](https://doi.org/10.5281/zenodo.24173649)
+[Read the paper (PDF)](docs/paper.pdf)
 
 ## Results
 
